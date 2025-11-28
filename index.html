@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Portal</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Campus Portal</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#course-registration">Course Registration</a>
+      <a href="#event-calendar">Event Calendar</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Welcome Section -->
+    <section>
+      <h2>Welcome</h2>
+      <p>Select a feature from the navigation.</p>
+    </section>
+
+    <!-- Course Registration Section -->
+    <section id="course-registration">
+      <h2>Course Registration</h2>
+      <form>
+        <label for="student-name">Student Name:</label>
+        <input type="text" id="student-name" name="student-name" required />
+
+        <label for="student-id">Student ID:</label>
+        <input type="text" id="student-id" name="student-id" required />
+
+        <label for="course">Select Course:</label>
+        <select id="course" name="course" required>
+          <option value="">--Choose a Course--</option>
+          <option value="cs101">CS101 - Introduction to Programming</option>
+          <option value="db202">DB202 - Database Systems</option>
+          <option value="net303">NET303 - Computer Networks</option>
+          <option value="ml404">ML404 - Machine Learning</option>
+        </select>
+
+        <button type="submit">Register</button>
+      </form>
+    </section>
+
+    <!-- Event Calendar Section -->
+    <section id="event-calendar">
+      <h2>Event Calendar</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Event</th>
+            <th>Location</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Dec 5, 2025</td>
+            <td>Guest Lecture: AI in Education</td>
+            <td>Main Auditorium</td>
+          </tr>
+          <tr>
+            <td>Dec 12, 2025</td>
+            <td>Sports Meet</td>
+            <td>Campus Grounds</td>
+          </tr>
+          <tr>
+            <td>Dec 20, 2025</td>
+            <td>Hackathon</td>
+            <td>Innovation Lab</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <small>&copy; 2025 Campus Portal</small>
+  </footer>
+</body>
+</html>
